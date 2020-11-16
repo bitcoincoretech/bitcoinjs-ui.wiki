@@ -1,4 +1,4 @@
-https://github.com/bitcoinjs/bitcoinjs-lib/blob/master/test/fixtures/embed.json
+[More Embed Payment Test Data](https://github.com/bitcoinjs/bitcoinjs-lib/blob/master/test/fixtures/embed.json)
 
 ### Test 1 (provide output script)
 ![image](https://user-images.githubusercontent.com/65119838/99268517-f0970300-282d-11eb-85e2-334ce4e370cc.png)
