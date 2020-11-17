@@ -8,7 +8,21 @@ The below test case is described in the [BIP 174 Test Vectors](https://github.co
 The private keys in the tests below are derived from the following master private key:
 
 * Extended Private Key: <pre>tprv8ZgxMBicQKsPd9TeAdPADNnSyH9SSUUbTVeFszDE23Ki6TBB5nCefAdHkK8Fm3qMQR6sHwA56zqRmKmxnHk37JkiFzvncDqoKmPWubu7hDF</pre>
-** Seed: <pre>cUkG8i1RFfWGWy5ziR11zJ5V4U4W3viSFCfyJmZnvQaUsd1xuF3T</pre>
+ 
+**Steps**
+  - click on the **Keys** button on the top right side of the screen
+  - on the pop-up click **Add HD Key**
+  - click the **More** button and paste the above master private key `tprv8ZgxMBicQK...` in the **HD Key** field
+  - click on **Convert**, the **Public Key** and the **Fingerprint** fields should now be populated
+  - click the **OK** (green) button for this private key
+  - click the **OK** button for the modal
+
+![image](https://user-images.githubusercontent.com/65119838/99426106-61145180-290c-11eb-9b9b-bc1a024fc271.png)
+
+  - now the **Keys** button should indicate that there is one (1) key configured
+
+![image](https://user-images.githubusercontent.com/65119838/99426832-51e1d380-290d-11eb-9abb-57f811ac623e.png)
+
 
 A creator creating a PSBT for a transaction which creates the following outputs:
 
