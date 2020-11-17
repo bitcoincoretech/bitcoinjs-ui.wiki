@@ -1,6 +1,9 @@
 [More P2SH Test Data](https://github.com/bitcoinjs/bitcoinjs-lib/blob/master/test/fixtures/p2sh.json)
 
-![image](https://user-images.githubusercontent.com/65119838/99368847-58982880-28c4-11eb-8901-7839450689a4.png)
+![image](https://user-images.githubusercontent.com/65119838/99394880-4cbe5d80-28e8-11eb-88b7-b0222f28e0a6.png)
+![image](https://user-images.githubusercontent.com/65119838/99394902-58aa1f80-28e8-11eb-80b4-70c13698e88e.png)
+![image](https://user-images.githubusercontent.com/65119838/99394921-619af100-28e8-11eb-8ed1-1738f8a00bf9.png)
+
 
 
 ```
