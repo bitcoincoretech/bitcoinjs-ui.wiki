@@ -1,6 +1,8 @@
 [More P2WPKH Test Data](https://github.com/bitcoinjs/bitcoinjs-lib/blob/master/test/fixtures/p2wpkh.json)
 
-![image](https://user-images.githubusercontent.com/65119838/99374711-89c82700-28cb-11eb-8088-cbe5cfedf9c1.png)
+![image](https://user-images.githubusercontent.com/65119838/99397110-467db080-28eb-11eb-9033-0aa2c147754d.png)
+![image](https://user-images.githubusercontent.com/65119838/99397158-5ac1ad80-28eb-11eb-82de-bfb8cb393a90.png)
+
 
 
 ```
