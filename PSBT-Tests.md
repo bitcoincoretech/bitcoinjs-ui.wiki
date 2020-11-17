@@ -40,6 +40,15 @@ The below test case is described in the [BIP 174 Test Vectors](https://github.co
 ![image](https://user-images.githubusercontent.com/65119838/99428484-60c98580-290f-11eb-9a50-04d4886b809d.png)
   
 ### Edit Lock Script
+On the opened pop-up perform the following steps
+
+**Steps**
+  - for **Payment Type** select **P2WPKH (Pay to Witness Public Key Hash)**
+  - for **Address** enter `tb1qmpwzkuwsqc9snjvgdt4czhjsnywa5yjdzglap9`(this is for **Bitcoin Test Network**)
+  - click the **Check** button. Values should be automatically filled on the right side **Computed Value** column
+
+![image](https://user-images.githubusercontent.com/65119838/99429794-25c85180-2911-11eb-96a4-63e8e60e256b.png)
+
 
 ## Add Inputs
 and spends the following inputs:
