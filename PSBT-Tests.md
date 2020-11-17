@@ -39,6 +39,7 @@ The below test case is described in the [BIP 174 Test Vectors](https://github.co
 
 ![image](https://user-images.githubusercontent.com/65119838/99428484-60c98580-290f-11eb-9a50-04d4886b809d.png)
   
+### Edit Lock Script
 
 ## Add Inputs
 and spends the following inputs:
