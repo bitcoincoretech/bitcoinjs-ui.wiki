@@ -1,10 +1,11 @@
 The below test case is described in the [BIP 174 Test Vectors](https://github.com/bitcoin/bips/blob/master/bip-0174.mediawiki)
+The blockqoted text is the original BIP 174 text.
 
-### PSBT UI Start Page
+## PSBT UI Start Page
 ![image](https://user-images.githubusercontent.com/65119838/99425767-f400bc00-290b-11eb-941e-9647a8aa4ffe.png)
 
 
-### Add master private key
+## Add master private key
 The private keys in the tests below are derived from the following master private key:
 
 * Extended Private Key: <pre>tprv8ZgxMBicQKsPd9TeAdPADNnSyH9SSUUbTVeFszDE23Ki6TBB5nCefAdHkK8Fm3qMQR6sHwA56zqRmKmxnHk37JkiFzvncDqoKmPWubu7hDF</pre>
@@ -23,12 +24,21 @@ The private keys in the tests below are derived from the following master privat
 
 ![image](https://user-images.githubusercontent.com/65119838/99426832-51e1d380-290d-11eb-9abb-57f811ac623e.png)
 
+## Add Outputs
+> A creator creating a PSBT for a transaction which creates the following outputs:
 
-A creator creating a PSBT for a transaction which creates the following outputs:
+> * scriptPubKey: <tt>0014d85c2b71d0060b09c9886aeb815e50991dda124d</tt>, Amount: <tt>1.49990000</tt>
+> * scriptPubKey: <tt>001400aea9a2e5f0f876a588df5546e8742d1d87008f</tt>, Amount: <tt>1.00000000</tt>
 
-* scriptPubKey: <tt>0014d85c2b71d0060b09c9886aeb815e50991dda124d</tt>, Amount: <tt>1.49990000</tt>
-* scriptPubKey: <tt>001400aea9a2e5f0f876a588df5546e8742d1d87008f</tt>, Amount: <tt>1.00000000</tt>
+**Steps**
+  - click on the **Add Output** button
+  - fill in the value on the recently create **Output**
 
+
+![image](https://user-images.githubusercontent.com/65119838/99427383-0845b880-290e-11eb-84b3-ba60deeaecf7.png)
+  
+
+## Add Inputs
 and spends the following inputs:
 
 * TXID: <tt>75ddabb27b8845f5247975c8a5ba7c6f336c4570708ebe230caf6db5217ae858</tt>, Index: <tt>0</tt>
