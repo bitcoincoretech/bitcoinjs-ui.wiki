@@ -140,8 +140,22 @@ Set the Redeem Script for the UTXO
 ![image](https://user-images.githubusercontent.com/65119838/99549343-37b5fd00-29c2-11eb-9004-8645a278bfde.png)
 
   - a new **Public Key** entry should be added
-  - click on the More button next to the **Public Key**
+  - click on the **More** button next to the **Public Key**
+  - on the expanded panel **Select the Key** with name **d90c6a4f** (same as the fingerprint)
+  - the **Fingerprint** `d90c6a4f` value will be filled in
+  - enter `m/0'/0'/0'` for the **Path** field and click **Check**
+  - the derived **Public Key** value (`029583bf39a...`) should be filled in
 
+![image](https://user-images.githubusercontent.com/65119838/99549790-b57a0880-29c2-11eb-8798-f35d071834ef.png)
+
+  - remember to click the green **OK** button on top
+  - add another **Public Key** and repeat the same steps for it, but using the `m/0'/0'/1'` **Derivation Path**
+  - after the two **Public Keys** are configured, chick the **Check** button
+  - the **Output Script** will be computed
+
+![image](https://user-images.githubusercontent.com/65119838/99551453-8a90b400-29c4-11eb-81de-103bc4af01e6.png)
+
+  - click **Wrap in P2SH** below the **Output Script**
 
 Must create this PSBT:
 
