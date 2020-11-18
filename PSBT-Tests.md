@@ -128,7 +128,19 @@ Set the Redeem Script for the UTXO
 
 ![image](https://user-images.githubusercontent.com/65119838/99548086-f113d300-29c0-11eb-9afb-d5db5240df38.png)
 
+  - the P2SH payment data is already filled in
+  - change the **Payment Type** to **P2MS**
 
+![image](https://user-images.githubusercontent.com/65119838/99548415-4e0f8900-29c1-11eb-9472-87814e7a66e9.png)
+  
+  - clear the P2SH **Output**
+  - set the **Signatures (M)** value to `2`
+  - click on the **Add Public Key** button
+
+![image](https://user-images.githubusercontent.com/65119838/99549343-37b5fd00-29c2-11eb-9004-8645a278bfde.png)
+
+  - a new **Public Key** entry should be added
+  - click on the More button next to the **Public Key**
 
 
 Must create this PSBT:
