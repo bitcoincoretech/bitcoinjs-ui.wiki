@@ -41,7 +41,7 @@ The below test case is described in the [BIP 174 Test Vectors](https://github.co
   
 
 ### Edit Lock Script
-On the opened pop-up perform the following steps
+Click the **Edit Script** icon. On the opened pop-up perform the following steps
 
 **Steps**
   - for **Payment Type** select **P2WPKH (Pay to Witness Public Key Hash)**
@@ -52,9 +52,11 @@ On the opened pop-up perform the following steps
 
   - click **OK** for the modal. The **Lock Script** (scriptPubKey) value should be filled in
 
-![image](https://user-images.githubusercontent.com/65119838/99532416-f1a26e80-29ac-11eb-978b-6e8e47181531.png)
+![image](https://user-images.githubusercontent.com/65119838/99532925-bce2e700-29ad-11eb-886b-e5a17993c9c7.png)
 
   - perform the same steps for the second input (**Address**: `tb1qqzh2ngh97ru8dfvgma25d6r595wcwqy06sqc03`)
+
+![image](https://user-images.githubusercontent.com/65119838/99532954-c66c4f00-29ad-11eb-8ffe-e6b89e48059c.png)
 
 ## Add Inputs
 and spends the following inputs:
