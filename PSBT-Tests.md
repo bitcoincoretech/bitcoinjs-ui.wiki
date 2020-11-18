@@ -39,6 +39,7 @@ The below test case is described in the [BIP 174 Test Vectors](https://github.co
 
 ![image](https://user-images.githubusercontent.com/65119838/99428484-60c98580-290f-11eb-9a50-04d4886b809d.png)
   
+
 ### Edit Lock Script
 On the opened pop-up perform the following steps
 
@@ -49,6 +50,11 @@ On the opened pop-up perform the following steps
 
 ![image](https://user-images.githubusercontent.com/65119838/99429794-25c85180-2911-11eb-96a4-63e8e60e256b.png)
 
+  - click **OK** for the modal. The **Lock Script** (scriptPubKey) value should be filled in
+
+![image](https://user-images.githubusercontent.com/65119838/99532416-f1a26e80-29ac-11eb-978b-6e8e47181531.png)
+
+  - perform the same steps for the second input (**Address**: `tb1qqzh2ngh97ru8dfvgma25d6r595wcwqy06sqc03`)
 
 ## Add Inputs
 and spends the following inputs:
