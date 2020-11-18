@@ -2,11 +2,11 @@ The below test case is described in the [BIP 174 Test Vectors](https://github.co
 
 > The blockquoted text is the original BIP 174 text.
 
-## PSBT UI Start Page
+# PSBT UI Start Page
 ![image](https://user-images.githubusercontent.com/65119838/99425767-f400bc00-290b-11eb-941e-9647a8aa4ffe.png)
 
 
-## Add master private key
+# Add master private key
 > The private keys in the tests below are derived from the following master private key:
 
 > * Extended Private Key: <pre>tprv8ZgxMBicQKsPd9TeAdPADNnSyH9SSUUbTVeFszDE23Ki6TBB5nCefAdHkK8Fm3qMQR6sHwA56zqRmKmxnHk37JkiFzvncDqoKmPWubu7hDF</pre>
@@ -26,7 +26,7 @@ The below test case is described in the [BIP 174 Test Vectors](https://github.co
 
 ![image](https://user-images.githubusercontent.com/65119838/99426832-51e1d380-290d-11eb-9abb-57f811ac623e.png)
 
-## Add Outputs
+# Add Outputs
 > A creator creating a PSBT for a transaction which creates the following outputs:
 
 > * scriptPubKey: <tt>0014d85c2b71d0060b09c9886aeb815e50991dda124d</tt>, Amount: <tt>1.49990000</tt>
@@ -40,7 +40,7 @@ The below test case is described in the [BIP 174 Test Vectors](https://github.co
 ![image](https://user-images.githubusercontent.com/65119838/99428484-60c98580-290f-11eb-9a50-04d4886b809d.png)
   
 
-### Edit Lock Script
+## Edit Lock Script
 Click the **Edit Script** icon. On the opened pop-up perform the following steps
 
 **Steps**
@@ -58,7 +58,7 @@ Click the **Edit Script** icon. On the opened pop-up perform the following steps
 
 ![image](https://user-images.githubusercontent.com/65119838/99532954-c66c4f00-29ad-11eb-8ffe-e6b89e48059c.png)
 
-## Add Inputs
+# Add Inputs
 > and spends the following inputs:
 
 > * TXID: <tt>75ddabb27b8845f5247975c8a5ba7c6f336c4570708ebe230caf6db5217ae858</tt>, Index: <tt>0</tt>
@@ -73,7 +73,7 @@ Click the **Edit Script** icon. On the opened pop-up perform the following steps
 
 ![image](https://user-images.githubusercontent.com/65119838/99542618-f4a45b80-29ba-11eb-9aa3-acc1a1c03f54.png)
 
-## Export PSBT
+# Export PSBT
 
 > must create this PSBT:
 > * Bytes in Hex: <pre>70736274ff01009a020000000258e87a21b56daf0c23be8e7070456c336f7cbaa5c8757924f545887bb2abdd750000000000ffffffff838d0427d0ec650a68aa46bb0b098aea4422c071b2ca78352a077959d07cea1d0100000000ffffffff0270aaf00800000000160014d85c2b71d0060b09c9886aeb815e50991dda124d00e1f5050000000016001400aea9a2e5f0f876a588df5546e8742d1d87008f000000000000000000</pre>
@@ -86,7 +86,7 @@ The PSBT can be exported as Base64 string or as Hex string
 
 ![image](https://user-images.githubusercontent.com/65119838/99543324-bb202000-29bb-11eb-8f87-1ea3198dc540.png)
 
-## Configure UTXOs and Derivation Paths
+# Configure UTXOs and Derivation Paths
 
 > Given the above PSBT, an updater with only the following:
 >
@@ -106,7 +106,7 @@ The PSBT can be exported as Base64 string or as Hex string
 > ** Key: <tt>03a9a4c37f5996d3aa25dbac6b570af0650394492942460b354753ed9eeca58771</tt>, Derivation Path: <tt>m/0'/0'/4'</tt>
 > ** Key: <tt>027f6399757d2eff55a136ad02c684b1838b6556e5f1b6b34282a94b6b50051096</tt>, Derivation Path: <tt>m/0'/0'/5'</tt>
 
-### Configure non-witness UTXO (Input [0])
+## Configure non-witness UTXO (Input [0])
 
 Set the Transaction that it is being spent from.
 
@@ -119,7 +119,7 @@ Set the Transaction that it is being spent from.
 
   - make sure that the **Previous TX ID** stays the same (`75ddabb27b8845f5247975c8a5ba7c6f336c4570708ebe230caf6db5217ae858`)
 
-Set the Redeem Script for the UTXO
+### Set the Redeem Script for the UTXO
 
 **Steps**:
   - click the **More** button next to the **Previous Output Index** input
@@ -171,7 +171,7 @@ Set the Redeem Script for the UTXO
 
 ![image](https://user-images.githubusercontent.com/65119838/99559614-a77db500-29cd-11eb-8bf3-9587694f1196.png)
 
-
+### Set the Witness Script for the UTXO
 
 Must create this PSBT:
 
