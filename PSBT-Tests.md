@@ -84,7 +84,7 @@ The PSBT can be exported as Base64 string or as Hex string
 **Steps**:
   - click on the **Export** button
 
-![image](https://user-images.githubusercontent.com/65119838/99543048-641a4b00-29bb-11eb-95e1-464e05ce234c.png)
+![image](https://user-images.githubusercontent.com/65119838/99543324-bb202000-29bb-11eb-8f87-1ea3198dc540.png)
 
 
 Given the above PSBT, an updater with only the following:
