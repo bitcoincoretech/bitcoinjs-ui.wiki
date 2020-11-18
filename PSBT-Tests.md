@@ -155,7 +155,14 @@ Set the Redeem Script for the UTXO
 
 ![image](https://user-images.githubusercontent.com/65119838/99551453-8a90b400-29c4-11eb-81de-103bc4af01e6.png)
 
-  - click **Wrap in P2SH** below the **Output Script**
+  - click the **Wrap in P2SH** button
+
+![image](https://user-images.githubusercontent.com/65119838/99557635-9338b880-29cb-11eb-809f-e9df481e74c2.png)
+![image](https://user-images.githubusercontent.com/65119838/99558247-34277380-29cc-11eb-9e9e-18dbbdcc2bcd.png)
+
+   - click the **OK** button on the pop-up
+
+
 
 Must create this PSBT:
 
