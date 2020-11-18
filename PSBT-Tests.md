@@ -150,7 +150,7 @@ Set the Redeem Script for the UTXO
 
   - remember to click the green **OK** button on top
   - add another **Public Key** and repeat the same steps for it, but using the `m/0'/0'/1'` **Derivation Path**
-  - after the two **Public Keys** are configured, chick the **Check** button
+  - after the two **Public Keys** are configured, click the **Check** button
   - the **Output Script** will be computed
 
 ![image](https://user-images.githubusercontent.com/65119838/99551453-8a90b400-29c4-11eb-81de-103bc4af01e6.png)
@@ -161,6 +161,15 @@ Set the Redeem Script for the UTXO
 ![image](https://user-images.githubusercontent.com/65119838/99558247-34277380-29cc-11eb-9e9e-18dbbdcc2bcd.png)
 
    - click the **OK** button on the pop-up
+
+![image](https://user-images.githubusercontent.com/65119838/99558915-e4957780-29cc-11eb-916b-5853eade3a93.png)
+
+   - check that the **Redeem Script** is identical with the one provided by the **Previous Transaction** (hash: `0fb9463421696b82c833af241c78c17ddbde4934`)
+   - click the green **OK** button
+   - the Output type should change to **p2sh-p2ms**
+   - the **Redeem Scripts** should be also be present in the **Script** section, next to the **Unlock Script**
+
+![image](https://user-images.githubusercontent.com/65119838/99559614-a77db500-29cd-11eb-8bf3-9587694f1196.png)
 
 
 
