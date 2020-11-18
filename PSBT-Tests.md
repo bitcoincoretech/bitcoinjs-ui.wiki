@@ -108,14 +108,26 @@ The PSBT can be exported as Base64 string or as Hex string
 
 ### Configure non-witness UTXO (Input [0])
 
-In order to set the Transaction that it is being spent from do the following
+Set the Transaction that it is being spent from.
 
 **Steps**:
   - click the **Set TX** button
-  - in the open pop-up provide the **Transaction Hex** value  `0200000000010158e87a21b56daf0c23be8e7070456c336f7cbaa5c8757924f545887bb2abdd7501000000171600145f275f436b09a8cc9a2eb2a2f528485c68a56323feffffff02d8231f1b0100000017a914aed962d6654f9a2b36608eb9d64d2b260db4f1118700c2eb0b0000000017a914b7f5faf40e3d40a5a459b1db3535f2b72fa921e88702483045022100a22edcc6e5bc511af4cc4ae0de0fcd75c7e04d8c1c3a8aa9d820ed4b967384ec02200642963597b9b1bc22c75e9f3e117284a962188bf5e8a74c895089046a20ad770121035509a48eb623e10aace8bfd0212fdb8a8e5af3c94b0b133b95e114cab89e4f7965000000`
+  - in the open pop-up provide the **Transaction Hex** value  `0200000001aad73931018bd25f84ae400b68848be09db706eac2ac18298babee71ab656f8b0000000048473044022058f6fc7c6a33e1b31548d481c826c015bd30135aad42cd67790dab66d2ad243b02204a1ced2604c6735b6393e5b41691dd78b00f0c5942fb9f751856faa938157dba01feffffff0280f0fa020000000017a9140fb9463421696b82c833af241c78c17ddbde493487d0f20a270100000017a91429ca74f8a08f81999428185c97b5d852e4063f618765000000`
   - click **OK** on the pop-up
 
 ![image](https://user-images.githubusercontent.com/65119838/99546837-84e49f80-29bf-11eb-905d-e47d4775a99a.png)
+
+  - make sure that the **Previous TX ID** stays the same (`75ddabb27b8845f5247975c8a5ba7c6f336c4570708ebe230caf6db5217ae858`)
+
+Set the Redeem Script for the UTXO
+
+**Steps**:
+  - click the **More** button next to the **Previous Output Index** input
+  - the **Lock Script** is already filled in from the **Previous Transaction Hex**
+  - click the edit script icon
+
+![image](https://user-images.githubusercontent.com/65119838/99548086-f113d300-29c0-11eb-9afb-d5db5240df38.png)
+
 
 
 
