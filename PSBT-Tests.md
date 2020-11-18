@@ -59,14 +59,33 @@ Click the **Edit Script** icon. On the opened pop-up perform the following steps
 ![image](https://user-images.githubusercontent.com/65119838/99532954-c66c4f00-29ad-11eb-8ffe-e6b89e48059c.png)
 
 ## Add Inputs
-and spends the following inputs:
+> and spends the following inputs:
 
-* TXID: <tt>75ddabb27b8845f5247975c8a5ba7c6f336c4570708ebe230caf6db5217ae858</tt>, Index: <tt>0</tt>
-* TXID: <tt>1dea7cd05979072a3578cab271c02244ea8a090bbb46aa680a65ecd027048d83</tt>, Index: <tt>1</tt>
+> * TXID: <tt>75ddabb27b8845f5247975c8a5ba7c6f336c4570708ebe230caf6db5217ae858</tt>, Index: <tt>0</tt>
+> * TXID: <tt>1dea7cd05979072a3578cab271c02244ea8a090bbb46aa680a65ecd027048d83</tt>, Index: <tt>1</tt>
 
-must create this PSBT:
-* Bytes in Hex: <pre>70736274ff01009a020000000258e87a21b56daf0c23be8e7070456c336f7cbaa5c8757924f545887bb2abdd750000000000ffffffff838d0427d0ec650a68aa46bb0b098aea4422c071b2ca78352a077959d07cea1d0100000000ffffffff0270aaf00800000000160014d85c2b71d0060b09c9886aeb815e50991dda124d00e1f5050000000016001400aea9a2e5f0f876a588df5546e8742d1d87008f000000000000000000</pre>
-* Base64 String: <pre>cHNidP8BAJoCAAAAAljoeiG1ba8MI76OcHBFbDNvfLqlyHV5JPVFiHuyq911AAAAAAD/////g40EJ9DsZQpoqka7CwmK6kQiwHGyyng1Kgd5WdB86h0BAAAAAP////8CcKrwCAAAAAAWABTYXCtx0AYLCcmIauuBXlCZHdoSTQDh9QUAAAAAFgAUAK6pouXw+HaliN9VRuh0LR2HAI8AAAAAAAAAAAA=</pre>
+**Steps**:
+  - click the **Add Input** button and fill in the **Previous TX ID** and **Previous Output Index**
+
+![image](https://user-images.githubusercontent.com/65119838/99542181-69c36100-29ba-11eb-9cc1-6cbe5dd892e1.png)
+
+  - do the same for the second input
+
+![image](https://user-images.githubusercontent.com/65119838/99542618-f4a45b80-29ba-11eb-9aa3-acc1a1c03f54.png)
+
+## Export PSBT
+
+> must create this PSBT:
+> * Bytes in Hex: <pre>70736274ff01009a020000000258e87a21b56daf0c23be8e7070456c336f7cbaa5c8757924f545887bb2abdd750000000000ffffffff838d0427d0ec650a68aa46bb0b098aea4422c071b2ca78352a077959d07cea1d0100000000ffffffff0270aaf00800000000160014d85c2b71d0060b09c9886aeb815e50991dda124d00e1f5050000000016001400aea9a2e5f0f876a588df5546e8742d1d87008f000000000000000000</pre>
+> * Base64 String: <pre>cHNidP8BAJoCAAAAAljoeiG1ba8MI76OcHBFbDNvfLqlyHV5JPVFiHuyq911AAAAAAD/////g40EJ9DsZQpoqka7CwmK6kQiwHGyyng1Kgd5WdB86h0BAAAAAP////8CcKrwCAAAAAAWABTYXCtx0AYLCcmIauuBXlCZHdoSTQDh9QUAAAAAFgAUAK6pouXw+HaliN9VRuh0LR2HAI8AAAAAAAAAAAA=</pre>
+
+The PSBT can be exported as Base64 string or as Hex string
+
+**Steps**:
+  - click on the **Export** button
+
+![image](https://user-images.githubusercontent.com/65119838/99543048-641a4b00-29bb-11eb-95e1-464e05ce234c.png)
+
 
 Given the above PSBT, an updater with only the following:
 
