@@ -159,13 +159,13 @@ Set the Transaction that it is being spent from.
       - ![image](https://user-images.githubusercontent.com/65119838/99558247-34277380-29cc-11eb-9e9e-18dbbdcc2bcd.png)
 
    - click the **OK** button on the pop-up
-![image](https://user-images.githubusercontent.com/65119838/99558915-e4957780-29cc-11eb-916b-5853eade3a93.png)
+      - ![image](https://user-images.githubusercontent.com/65119838/99558915-e4957780-29cc-11eb-916b-5853eade3a93.png)
 
    - check that the **Redeem Script** is identical with the one provided by the **Previous Transaction** (hash: `0fb9463421696b82c833af241c78c17ddbde4934`)
    - click the green **OK** button
    - the Output type should change to **p2sh-p2ms**
    - the **Redeem Scripts** should be also be present in the **Script** section, next to the **Unlock Script**
-![image](https://user-images.githubusercontent.com/65119838/99559614-a77db500-29cd-11eb-8bf3-9587694f1196.png)
+      - ![image](https://user-images.githubusercontent.com/65119838/99559614-a77db500-29cd-11eb-8bf3-9587694f1196.png)
 
 ## Configure witness UTXO (Input [1])
 The witness script in this case is also a **P2MS (2 of 2)** wrapped in a **P2WSH** which is again wrapped in a **P2SH**
