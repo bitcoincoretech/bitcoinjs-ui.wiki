@@ -315,6 +315,13 @@ After the **PSBTs** have been **Signed**, we can move to the **Combine** phase.
 
 After the **PSBTs** have been combined, we can move to the **Finalize** phase.
 
+**Steps**:
+  - click the **Next** button
+  - click the **Finalize** button
+    - ![image](https://user-images.githubusercontent.com/65119838/99670811-ca65a300-2a79-11eb-8b45-daa29092078f.png)
+  - on the pop-up click the Finalize All button. It is also possible to only **Finalize** one fo the **Inputs**
+    - 
+
 # Extract the Transaction
 
 [PSBT 174 Test Vector:](https://github.com/bitcoincoretech/bips/blob/master/bip-0174.mediawiki)
