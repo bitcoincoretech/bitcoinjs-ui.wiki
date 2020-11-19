@@ -245,6 +245,18 @@ After the PSBT was updated, we can move to the **Sign** phase.
   - remember to click the green **OK** button
     - ![image](https://user-images.githubusercontent.com/65119838/99661186-23c6d580-2a6c-11eb-9dfc-8e8f279cac07.png)
   - repeat the above steps for the second key (`cR6SXDoyfQrcp4piaiHE97Rsgta9mNhGTen9XeonVgwsh4iSgw6d`)
+  - click the **OK** button on the pop-up. Now the **Keys** button should show the number 3 next to it.
+
+## Partially Sign Inputs
+
+Steps:
+  - click the **Sign** button
+  - on the open pop-up select the **Key for Signing** (the first one configured above)
+  - click the **Sign All** button
+  - the **Signature** field for **Input [0]** should be filled in
+  - do the same for the second key. It should sign **Input [1]**
+  - click the OK button on the pop-up
+    - ![image](https://user-images.githubusercontent.com/65119838/99662637-304c2d80-2a6e-11eb-8b87-77c3ec3561ae.png)
 
 [PSBT 174 Test Vector:](https://github.com/bitcoincoretech/bips/blob/master/bip-0174.mediawiki)
 > must create this PSBT:
