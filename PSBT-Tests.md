@@ -19,12 +19,10 @@ The below test case is described in the [BIP 174 Test Vectors](https://github.co
   - click the **More** button and paste the above master private key `tprv8ZgxMBicQK...` in the **HD Key** field
   - click on **Convert**, the **Public Key** and the **Fingerprint** fields should now be populated
   - click the **OK** (green) button for this private key
-  - click the **OK** button for the modal
-
+  - click the **OK** button on the pop-up
 ![image](https://user-images.githubusercontent.com/65119838/99426106-61145180-290c-11eb-9b9b-bc1a024fc271.png)
 
   - now the **Keys** button should indicate that there is one (1) key configured
-
 ![image](https://user-images.githubusercontent.com/65119838/99426832-51e1d380-290d-11eb-9abb-57f811ac623e.png)
 
 # Add Outputs
@@ -37,8 +35,6 @@ The below test case is described in the [BIP 174 Test Vectors](https://github.co
 **Steps**
   - click on the **Add Output** button
   - fill in the **Value(sats)** on the recently create **Output**
-
-
 ![image](https://user-images.githubusercontent.com/65119838/99428484-60c98580-290f-11eb-9a50-04d4886b809d.png)
   
 
@@ -49,15 +45,12 @@ Click the **Edit Script** icon. On the opened pop-up perform the following steps
   - for **Payment Type** select **P2WPKH (Pay to Witness Public Key Hash)**
   - for **Address** enter `tb1qmpwzkuwsqc9snjvgdt4czhjsnywa5yjdzglap9`(this is for **Bitcoin Test Network**)
   - click the **Check** button. Values should be automatically filled on the right side **Computed Value** column
-
 ![image](https://user-images.githubusercontent.com/65119838/99429794-25c85180-2911-11eb-96a4-63e8e60e256b.png)
 
-  - click **OK** for the modal. The **Lock Script** (scriptPubKey) value should be filled in
-
+  - click **OK** on the pop-up. The **Lock Script** (scriptPubKey) value should be filled in
 ![image](https://user-images.githubusercontent.com/65119838/99532925-bce2e700-29ad-11eb-886b-e5a17993c9c7.png)
 
   - perform the same steps for the second input (**Address**: `tb1qqzh2ngh97ru8dfvgma25d6r595wcwqy06sqc03`)
-
 ![image](https://user-images.githubusercontent.com/65119838/99532954-c66c4f00-29ad-11eb-8ffe-e6b89e48059c.png)
 
 # Add Inputs
@@ -70,11 +63,9 @@ Click the **Edit Script** icon. On the opened pop-up perform the following steps
 
 **Steps**:
   - click the **Add Input** button and fill in the **Previous TX ID** and **Previous Output Index**
-
 ![image](https://user-images.githubusercontent.com/65119838/99542181-69c36100-29ba-11eb-9cc1-6cbe5dd892e1.png)
 
   - do the same for the second input
-
 ![image](https://user-images.githubusercontent.com/65119838/99542618-f4a45b80-29ba-11eb-9aa3-acc1a1c03f54.png)
 
 # Export PSBT
@@ -88,7 +79,6 @@ The PSBT can be exported as Base64 string or as Hex string
 
 **Steps**:
   - click on the **Export** button
-
 ![image](https://user-images.githubusercontent.com/65119838/99543324-bb202000-29bb-11eb-8f87-1ea3198dc540.png)
 
 # Update PSBT
@@ -97,7 +87,6 @@ After the PSBT was created, we can move to the **Update** phase.
 **Steps**:
   - if the **Updater** is the same as the **Creator** then click the **Next** button
   - if the **Updater** and the **Creator** are different, then **Creator** must **Export** the PSBT and the **Updater** must **Import** back the PSBT (as Base64 or Hex)
-
 ![image](https://user-images.githubusercontent.com/65119838/99641288-bbb7c580-2a52-11eb-9aaf-346ba3257938.png)
 
 
@@ -130,7 +119,6 @@ Set the Transaction that it is being spent from.
   - click the **Set TX** button
   - in the open pop-up provide the **Transaction Hex** value  `0200000001aad73931018bd25f84ae400b68848be09db706eac2ac18298babee71ab656f8b0000000048473044022058f6fc7c6a33e1b31548d481c826c015bd30135aad42cd67790dab66d2ad243b02204a1ced2604c6735b6393e5b41691dd78b00f0c5942fb9f751856faa938157dba01feffffff0280f0fa020000000017a9140fb9463421696b82c833af241c78c17ddbde493487d0f20a270100000017a91429ca74f8a08f81999428185c97b5d852e4063f618765000000`
   - click **OK** on the pop-up
-
 ![image](https://user-images.githubusercontent.com/65119838/99546837-84e49f80-29bf-11eb-905d-e47d4775a99a.png)
 
   - make sure that the **Previous TX ID** stays the same (`75ddabb27b8845f5247975c8a5ba7c6f336c4570708ebe230caf6db5217ae858`)
@@ -141,18 +129,15 @@ Set the Transaction that it is being spent from.
   - click the **More** button next to the **Previous Output Index** input
   - the **Lock Script** is already filled in from the **Previous Transaction Hex**
   - click the edit script icon
-
 ![image](https://user-images.githubusercontent.com/65119838/99548086-f113d300-29c0-11eb-9afb-d5db5240df38.png)
 
   - the P2SH payment data is already filled in
   - change the **Payment Type** to **P2MS**
-
 ![image](https://user-images.githubusercontent.com/65119838/99548415-4e0f8900-29c1-11eb-9472-87814e7a66e9.png)
   
   - clear the P2SH **Output**
   - set the **Signatures (M)** value to `2`
   - click on the **Add Public Key** button
-
 ![image](https://user-images.githubusercontent.com/65119838/99549343-37b5fd00-29c2-11eb-9004-8645a278bfde.png)
 
   - a new **Public Key** entry should be added
@@ -161,30 +146,25 @@ Set the Transaction that it is being spent from.
   - the **Fingerprint** `d90c6a4f` value will be filled in
   - enter `m/0'/0'/0'` for the **Path** field and click **Check**
   - the derived **Public Key** value (`029583bf39a...`) should be filled in
-
 ![image](https://user-images.githubusercontent.com/65119838/99549790-b57a0880-29c2-11eb-8798-f35d071834ef.png)
 
   - remember to click the green **OK** button on top
   - add another **Public Key** by repeating the same steps, but use the **Derivation Path** `m/0'/0'/1'`
   - after the two **Public Keys** are configured, click the **Check** button
   - the **Output Script** will be computed
-
 ![image](https://user-images.githubusercontent.com/65119838/99551453-8a90b400-29c4-11eb-81de-103bc4af01e6.png)
 
   - click the **Wrap in P2SH** button
-
 ![image](https://user-images.githubusercontent.com/65119838/99557635-9338b880-29cb-11eb-809f-e9df481e74c2.png)
 ![image](https://user-images.githubusercontent.com/65119838/99558247-34277380-29cc-11eb-9e9e-18dbbdcc2bcd.png)
 
    - click the **OK** button on the pop-up
-
 ![image](https://user-images.githubusercontent.com/65119838/99558915-e4957780-29cc-11eb-916b-5853eade3a93.png)
 
    - check that the **Redeem Script** is identical with the one provided by the **Previous Transaction** (hash: `0fb9463421696b82c833af241c78c17ddbde4934`)
    - click the green **OK** button
    - the Output type should change to **p2sh-p2ms**
    - the **Redeem Scripts** should be also be present in the **Script** section, next to the **Unlock Script**
-
 ![image](https://user-images.githubusercontent.com/65119838/99559614-a77db500-29cd-11eb-8bf3-9587694f1196.png)
 
 ### Set the Witness Script for the UTXO
