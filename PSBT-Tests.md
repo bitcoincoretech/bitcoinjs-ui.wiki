@@ -298,7 +298,7 @@ After the **PSBTs** have been **Signed**, we can move to the **Combine** phase.
      - the **Combiner** must first **Import** one of the signed **PSBTs**
   - click on the **Combine** button at the bottom of the page
     - ![image](https://user-images.githubusercontent.com/65119838/99667981-ccc5fe00-2a75-11eb-9f39-7cf35931653d.png)
-  - on the open pop-up paste the **PSBT Base64** text and click the **OK** button
+  - on the open pop-up paste the **Base64** text of the other **PSBT** and click the **OK** button
     - ![image](https://user-images.githubusercontent.com/65119838/99669038-2c70d900-2a77-11eb-8e87-ba8ceef26dbd.png)
   - the **PSBTs** from the two **Signers** have now been **Combined**
   - click on the **View Signatures** button at the bottom of the page in order to check that all signatures are present (scroll down to check the second input)
