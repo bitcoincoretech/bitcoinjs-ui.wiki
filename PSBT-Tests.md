@@ -41,7 +41,7 @@ The below test case is described in the [BIP 174 Test Vectors](https://github.co
       - ![image](https://user-images.githubusercontent.com/65119838/99428484-60c98580-290f-11eb-9a50-04d4886b809d.png)
   
 
-## Edit Lock Script
+### Edit Lock Script
 Click the **Edit Script** icon. On the opened pop-up perform the following steps
 
 **Steps**
@@ -224,7 +224,7 @@ Export the PSBT and compare it with the following values.
   - click the **OK** button for the pop-up
      - ![image](https://user-images.githubusercontent.com/65119838/99652524-9af66c80-2a60-11eb-947b-33a1f52ef88d.png)
 
-# Sign
+# Sign PSBTs
 
 [PSBT 174 Test Vector:](https://github.com/bitcoincoretech/bips/blob/master/bip-0174.mediawiki)
 > Given the above updated PSBT, a signer that supports SIGHASH_ALL for P2PKH and P2WPKH spends and uses RFC6979 for nonce generation and has the following keys:
