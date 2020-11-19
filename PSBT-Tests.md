@@ -181,7 +181,21 @@ Repeat the same steps for the second input, with the following differences:
      - ![image](https://user-images.githubusercontent.com/65119838/99646527-41d70a80-2a59-11eb-8c19-b0528f98656e.png)
 
 
+## Configure Derivation Paths for Outputs
+Both **Outputs** pay to a **P2WPKH**. The **addresses** have been provided, but not the actual **Public Keys**.
+Follow the below steps in order to configure the **Public Keys** and **Derivation Paths**:
 
+**Steps**:
+  - click on the **Lock Script** edit icon for the first **Output**
+  - on the pop-up click the **More** button for **Public Key** field
+  - select the **Key** and provide the **Derivation Path** `m/0'/0'/4'`
+  - click the **Check** button, the **Public Key** should be filled in
+  - remember to click the green **OK** button
+     - ![image](https://user-images.githubusercontent.com/65119838/99649845-6208c880-2a5d-11eb-8a8c-8b9d686729e9.png)
+  - click the **OK** button on the modal
+
+
+Export the PSBT and compare it with the following values. They should be identical.
 
 [PSBT 174 Test Vector:](https://github.com/bitcoincoretech/bips/blob/master/bip-0174.mediawiki)
 > Must create this PSBT:
