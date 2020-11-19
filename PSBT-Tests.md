@@ -1,3 +1,30 @@
+Table of Contents
+=================
+
+* [PSBT UI Start Page](#psbt-ui-start-page)
+  * [Add master private key](#add-master-private-key)
+* [Create PSBT](#create-psbt)
+  * [Add Outputs](#add-outputs)
+    * [Edit Lock Script](#edit-lock-script)
+  * [Add Inputs](#add-inputs)
+  * [Export PSBT](#export-psbt)
+* [Update PSBT](#update-psbt)
+  * [Configure non\-witness UTXO (Input [0])](#configure-non-witness-utxo-input-0)
+    * [Set the Redeem Script and the Derivation Paths](#set-the-redeem-script-and-the-derivation-paths)
+  * [Configure witness UTXO (Input [1])](#configure-witness-utxo-input-1)
+    * [Set the Witness Script and the Derivation Paths](#set-the-witness-script-and-the-derivation-paths)
+  * [Configure Derivation Paths for Outputs](#configure-derivation-paths-for-outputs)
+  * [Configure SIGHASH](#configure-sighash)
+* [Sign PSBTs](#sign-psbts)
+  * [Sign the PSBT \- Signer One](#sign-the-psbt---signer-one)
+    * [Add Keys for signing](#add-keys-for-signing)
+    * [Partially Sign Inputs](#partially-sign-inputs)
+  * [Sign the PSBT \- Signer Two](#sign-the-psbt---signer-two)
+    * [Note](#note)
+* [Combine PSBTs](#combine-psbts)
+* [Finalize the PSBT](#finalize-the-psbt)
+* [Extract the Transaction](#extract-the-transaction)
+
 
 The below test case is described in the [BIP 174 Test Vectors](https://github.com/bitcoin/bips/blob/master/bip-0174.mediawiki).
 
