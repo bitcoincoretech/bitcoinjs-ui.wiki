@@ -165,7 +165,7 @@ Set the Transaction that it is being spent from.
 ![image](https://user-images.githubusercontent.com/65119838/99549790-b57a0880-29c2-11eb-8798-f35d071834ef.png)
 
   - remember to click the green **OK** button on top
-  - add another **Public Key** and repeat the same steps for it, but using the `m/0'/0'/1'` **Derivation Path**
+  - add another **Public Key** by repeating the same steps, but use the **Derivation Path** `m/0'/0'/1'`
   - after the two **Public Keys** are configured, click the **Check** button
   - the **Output Script** will be computed
 
