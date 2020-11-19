@@ -271,9 +271,9 @@ Steps:
 > * <tt>cT7J9YpCwY3AVRFSjN6ukeEeWY6mhpbJPxRaDaP5QTdygQRxP9Au</tt> (<tt>m/0'/0'/1'</tt>)
 > * <tt>cNBc3SWUip9PPm1GjRoLEJT6T41iNzCYtD7qro84FMnM5zEqeJsE</tt> (<tt>m/0'/0'/3'</tt>)
 
-**Note**: **Signer Two** uses the **PSBT** created at the **Update** phase, not the **PSBT** signed by **Signer One**
-
-Repeat the steps **Sign the PSBT - Signer One** but use the keys for **Signer Two** (`cT7J9YpCwY3AVRFSjN6ukeEeWY6mhpbJPxRaDaP5QTdygQRxP9Au`, `cT7J9YpCwY3AVRFSjN6ukeEeWY6mhpbJPxRaDaP5QTdygQRxP9Au`)
+### Note
+ - **Signer Two** uses the **PSBT** created at the **Update** phase, not the **PSBT** signed by **Signer One**
+ - Repeat the steps **Sign the PSBT - Signer One** but use the keys for **Signer Two** (`cT7J9YpCwY3AVRFSjN6ukeEeWY6mhpbJPxRaDaP5QTdygQRxP9Au`, `cT7J9YpCwY3AVRFSjN6ukeEeWY6mhpbJPxRaDaP5QTdygQRxP9Au`)
 
 [PSBT 174 Test Vector:](https://github.com/bitcoincoretech/bips/blob/master/bip-0174.mediawiki)
 > must create this PSBT:
