@@ -167,9 +167,21 @@ Set the Transaction that it is being spent from.
    - the **Redeem Scripts** should be also be present in the **Script** section, next to the **Unlock Script**
 ![image](https://user-images.githubusercontent.com/65119838/99559614-a77db500-29cd-11eb-8bf3-9587694f1196.png)
 
+## Configure witness UTXO (Input [1])
+The witness script in this case is also a **P2MS (2 of 2)** wrapped in a **P2WSH** which is again wrapped in a **P2SH**
+
 ### Set the Witness Script for the UTXO
 Repeat the same steps for the second input, with the following differences:
-  - use the `m/0'/0'/2'` `m/0'/0'/3'`
+  - use the **Derivation Paths** `m/0'/0'/2'` and `m/0'/0'/3'` for the **Public Keys** when creating the **P2MS** payment
+  - first **Wrap in P2WSH** the **P2MS**
+  - then **Wrap in P2SH** the resulted **P2WSH**
+  - the resulted **Redeem Script** and **Lock Script** should be:
+     - ![image](https://user-images.githubusercontent.com/65119838/99646272-f4f33400-2a58-11eb-9c94-c8d733981feb.png)
+  - on the **Script** section, the **Witness Script** should be present now
+     - ![image](https://user-images.githubusercontent.com/65119838/99646527-41d70a80-2a59-11eb-8c19-b0528f98656e.png)
+
+
+
 
 [PSBT 174 Test Vector:](https://github.com/bitcoincoretech/bips/blob/master/bip-0174.mediawiki)
 > Must create this PSBT:
