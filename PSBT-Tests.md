@@ -322,6 +322,7 @@ After the **PSBTs** have been combined, we can move to the **Finalize** phase.
   - on the pop-up click the **Finalize All** button. It is also possible to only **Finalize** one of the **Inputs**
     - ![image](https://user-images.githubusercontent.com/65119838/99671399-aa82af00-2a7a-11eb-9fb9-7ef0d898b53a.png)
     - ![image](https://user-images.githubusercontent.com/65119838/99671550-db62e400-2a7a-11eb-8750-86fe12b6a0bc.png)
+  - the finalized scripts should now be visible
 
 
 # Extract the Transaction
