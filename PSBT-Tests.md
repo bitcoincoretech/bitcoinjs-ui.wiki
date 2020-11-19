@@ -172,6 +172,8 @@ Set the Transaction that it is being spent from.
 ![image](https://user-images.githubusercontent.com/65119838/99559614-a77db500-29cd-11eb-8bf3-9587694f1196.png)
 
 ### Set the Witness Script for the UTXO
+Repeat the same steps for the second input, with the following differences:
+  - use the `m/0'/0'/2'` `m/0'/0'/3'`
 
 Must create this PSBT:
 
