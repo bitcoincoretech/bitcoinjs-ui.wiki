@@ -3,7 +3,12 @@ Annotations allow users to share Bitcoin Transaction and to attach notes to cert
 The annotations are simple URL query params that can be added, removed and updated.
 
 ### Supported Annotations
-
+ - `tx_hex`: the actual transaction data in hex format
+ - `tx_note`: annotation for the entire transaction
+ - `tx_input_${i}_note`: annotation for the input at index `i` (eg: `tx_input_0_note`)
+ - `tx_input_${i}_script_note`: annotation for the unlock script at index `i` (`tx_input_0_script_note`)
+ - `tx_output_${i}_note`: annotation for the output at index `i` (eg: `tx_output_0_note`)
+ - `tx_output_${i}_script_note`: annotation for the unlock script at index `i` (`tx_input_0_script_note`)
 
 ### Query Parameters Example
 ```
