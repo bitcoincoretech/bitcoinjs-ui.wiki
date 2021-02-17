@@ -8,5 +8,4 @@
   * [P2SH UI](https://github.com/bitcoincoretech/bitcoinjs-ui/wiki/P2SH-Tests)
   * [P2WPKH UI](https://github.com/bitcoincoretech/bitcoinjs-ui/wiki/P2WPKH-Tests)
   * [P2WSH UI](https://github.com/bitcoincoretech/bitcoinjs-ui/wiki/P2WSH-Tests)
-
 * [Annotations](https://github.com/bitcoincoretech/bitcoinjs-ui/wiki/Annotations)
